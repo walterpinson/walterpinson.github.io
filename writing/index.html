@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Writing — Walter Pinson</title>
+  <meta name="description" content="Essays and articles by Walter Pinson on intent engineering, software architecture, and the AI-augmented era." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="/css/style.css" />
+  <link rel="icon" href="/favicon.ico" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <nav class="nav">
+        <a href="/" class="brand"><span class="dot"></span>Walter Pinson</a>
+        <button class="nav-toggle" aria-label="Toggle navigation">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links">
+          <li><a href="/">Home</a></li>
+          <li><a href="/writing/" class="active">Writing</a></li>
+          <li><a href="/about/">About</a></li>
+          <li><a href="/cv/">CV</a></li>
+          <li><a href="https://linkedin.com/in/walterpinson" class="nav-cta" target="_blank" rel="noopener">LinkedIn →</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-header">
+    <div class="container">
+      <p class="eyebrow">Writing</p>
+      <h1>Essays, field notes, <em>arguments</em>.</h1>
+      <p class="lede">
+        A current series on intent engineering — what software discipline looks like when
+        agents are in the loop. Plus a curated archive going back to 2009 covering
+        architecture, founder lessons, and blockchain.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ Featured series ============ -->
+  <section class="section" style="border-top: none; padding-top: 16px;">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="section-kicker">Current Series</p>
+          <h2 class="section-title">The <em>Intent-Engineering</em> Field Guide</h2>
+        </div>
+      </div>
+
+      <article class="featured">
+        <div>
+          <p class="featured-meta">Article 01 · Start here</p>
+          <h3>
+            <a href="https://medium.com/@walter.pinson/gherkin-may-be-the-most-consequential-language-of-the-ai-augmented-era-b6ce28f85a7e" target="_blank" rel="noopener">
+              Gherkin May Be the Most Consequential Language of the AI-Augmented Era
+            </a>
+          </h3>
+          <p>
+            The opening argument: Gherkin's Given–When–Then is not a testing curiosity,
+            it's a primitive for specifying intent in a way both humans and agents can
+            act on. A reframing of behavior-driven development for the era of coding
+            agents.
+          </p>
+          <div>
+            <span class="featured-tag">Intent Engineering</span>
+            <span class="featured-tag">BDD</span>
+            <span class="featured-tag">AI Agents</span>
+          </div>
+        </div>
+
+        <div class="featured-art" aria-hidden="true">
+          <pre class="gherkin-art">
+<span class="kw">Feature:</span> <span class="feat">Specify intent precisely</span>
+
+  <span class="kw">Scenario:</span> Agent receives clear specification
+    <span class="kw">Given</span> a well-formed intent
+    <span class="kw">And</span>   a contract for behavior
+   <span class="kw">When</span>  the agent generates code
+   <span class="kw">Then</span>  output matches expectation
+    <span class="kw">And</span>   the codebase improves</pre>
+        </div>
+      </article>
+
+      <p style="margin-top: 24px; font-family: var(--font-mono); font-size: 13px; color: var(--text-dim); letter-spacing: 0.05em;">
+        More articles in the series will be added as they publish on LinkedIn and Medium.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ Archive: foundations ============ -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="section-kicker">Archive · Foundations</p>
+          <h2 class="section-title">Architecture &amp; <em>engineering discipline</em>.</h2>
+        </div>
+      </div>
+
+      <div class="cards">
+
+        <a class="card card-link" href="https://walterpinson.com/The-Importance-of-Abstraction-in-Cloud-Computing/">
+          <div class="card-meta">
+            <span class="source">Architecture</span>
+            <span class="dot-sep">·</span>
+            <span>2009</span>
+          </div>
+          <h4>The Importance of Abstraction in Cloud Computing</h4>
+          <p>
+            On why platform abstraction is the durable bet. Written when "cloud" still
+            meant something specific — the argument has aged better than expected.
+          </p>
+        </a>
+
+        <a class="card card-link" href="https://walterpinson.com/Architectural-Fidelity-with-Globally-Distributed-Software-Development-Teams/">
+          <div class="card-meta">
+            <span class="source">Architecture</span>
+            <span class="dot-sep">·</span>
+            <span>2009</span>
+          </div>
+          <h4>Architectural Fidelity with Globally Distributed Teams</h4>
+          <p>
+            Risk management for software architects working with offshore teams. The
+            principles transfer cleanly to AI agents.
+          </p>
+        </a>
+
+        <a class="card card-link" href="https://walterpinson.com/Code-Contracts-in-NET-Help-Distributed-Software-Development-Teams/">
+          <div class="card-meta">
+            <span class="source">Engineering</span>
+            <span class="dot-sep">·</span>
+            <span>2009</span>
+          </div>
+          <h4>Code Contracts Help Distributed Teams</h4>
+          <p>
+            A fifteen-year-old argument for design-by-contract that turns out to be
+            exactly the right primitive for working with coding agents.
+          </p>
+        </a>
+
+        <a class="card card-link" href="https://walterpinson.com/Is-Cloud-Computing-Like-Teenage-Sex/">
+          <div class="card-meta">
+            <span class="source">Industry</span>
+            <span class="dot-sep">·</span>
+            <span>2009</span>
+          </div>
+          <h4>Is Cloud Computing Like Teenage Sex?</h4>
+          <p>
+            On hype cycles and what early-stage adoption of a paradigm actually looks
+            like — written when cloud was where AI is now.
+          </p>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Archive: founder & business ============ -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="section-kicker">Archive · Founder &amp; Business</p>
+          <h2 class="section-title">Building things from <em>nothing</em>.</h2>
+        </div>
+      </div>
+
+      <div class="cards">
+
+        <a class="card card-link" href="https://walterpinson.com/One-In-Twenty-A-Founder’s-Story/">
+          <div class="card-meta">
+            <span class="source">Founder Story</span>
+            <span class="dot-sep">·</span>
+            <span>2016</span>
+          </div>
+          <h4>One in Twenty: A Founder's Story</h4>
+          <p>
+            How a personal experience with credit-reporting errors led to founding Alekto
+            and what the lean-startup grind actually feels like from the inside.
+          </p>
+        </a>
+
+        <a class="card card-link" href="https://walterpinson.com/The-CFPB-Has-Been-on-a-Tear/">
+          <div class="card-meta">
+            <span class="source">Policy</span>
+            <span class="dot-sep">·</span>
+            <span>2015</span>
+          </div>
+          <h4>The CFPB Has Been on a Tear</h4>
+          <p>
+            On the early-era Consumer Financial Protection Bureau and what an actually
+            adversarial regulator looks like in practice.
+          </p>
+        </a>
+
+        <a class="card card-link" href="https://walterpinson.com/Late-Payers-Not-Always-At-Fault/">
+          <div class="card-meta">
+            <span class="source">Consumer Finance</span>
+            <span class="dot-sep">·</span>
+            <span>2016</span>
+          </div>
+          <h4>Late Payers Not Always At Fault</h4>
+          <p>
+            The reflexive narrative blames the consumer. The data tells a more
+            uncomfortable story about macro forces and structural risk.
+          </p>
+        </a>
+
+        <a class="card card-link" href="https://walterpinson.com/TSF-is-now-TSF/">
+          <div class="card-meta">
+            <span class="source">Startup Life</span>
+            <span class="dot-sep">·</span>
+            <span>2013</span>
+          </div>
+          <h4>TSF Is Now …TSF</h4>
+          <p>
+            A field note from Triangle Startup Factory's rebrand and what it taught me
+            about positioning a brand against its own history.
+          </p>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Archive: blockchain ============ -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="section-kicker">Archive · Blockchain</p>
+          <h2 class="section-title">Be your own <em>bank</em>.</h2>
+        </div>
+        <a href="https://www.youtube.com/@BlockBoys_byob" target="_blank" rel="noopener" class="section-link">
+          Watch Block Boys <span class="arrow">→</span>
+        </a>
+      </div>
+
+      <div class="cards">
+
+        <a class="card card-link" href="https://walterpinson.com/Bail-Ins-are-a-Thing/">
+          <div class="card-meta">
+            <span class="source">Blockchain</span>
+            <span class="dot-sep">·</span>
+            <span>2017</span>
+          </div>
+          <h4>So…, Bail-Ins Are a Thing</h4>
+          <p>
+            On a quiet form of consumer banking risk and why non-custodial wallets
+            exist. A foundational piece behind the Block Boys channel.
+          </p>
+        </a>
+
+        <a class="card card-link" href="https://walterpinson.com/Bitcoin-Movie-Review/">
+          <div class="card-meta">
+            <span class="source">Field Notes</span>
+            <span class="dot-sep">·</span>
+            <span>2017</span>
+          </div>
+          <h4>Bitcoin Movie Reviews</h4>
+          <p>
+            A series of reviews of bitcoin-era documentaries, including
+            <em>Deep Web</em>, the Ross Ulbricht story, and the cultural moment they
+            captured.
+          </p>
+        </a>
+
+        <a class="card card-link" href="https://www.youtube.com/@BlockBoys_byob" target="_blank" rel="noopener">
+          <div class="card-meta">
+            <span class="source">YouTube</span>
+            <span class="dot-sep">·</span>
+            <span>Ongoing</span>
+          </div>
+          <h4>Block Boys — Be Your Own Bank</h4>
+          <p>
+            Financial-literacy education and blockchain explainers on YouTube. Why
+            depositing money makes you an unsecured creditor — and what to do about it.
+          </p>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand"><span style="color: var(--accent)">·</span> Walter Pinson</p>
+          <p class="footer-tagline">
+            Strategist, engineer, operator. Twenty-five years of building software
+            that matters. Currently at Microsoft.
+          </p>
+        </div>
+        <div>
+          <h6>Site</h6>
+          <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="/writing/">Writing</a></li>
+            <li><a href="/about/">About</a></li>
+            <li><a href="/cv/">CV</a></li>
+          </ul>
+        </div>
+        <div>
+          <h6>Elsewhere</h6>
+          <ul>
+            <li><a href="https://linkedin.com/in/walterpinson" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="https://github.com/walterpinson" target="_blank" rel="noopener">GitHub</a></li>
+            <li><a href="https://www.youtube.com/@BlockBoys_byob" target="_blank" rel="noopener">YouTube · Block Boys</a></li>
+            <li><a href="mailto:walter@walterpinson.com">Email</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="year">2026</span> Walter Pinson <span class="accent-mark">·</span> All rights reserved</span>
+        <span>Built with intent <span class="accent-mark">·</span> Apex, NC</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/site.js"></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
